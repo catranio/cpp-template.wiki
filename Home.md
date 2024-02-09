@@ -1,1 +1,3 @@
-Welcome to the cpp-template wiki!
+Welcome to the IpsCoro wiki!
+
+## Table of contents
